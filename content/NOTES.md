@@ -4,3 +4,4 @@
 - guest-daybed-lounging.jpg shows a branded tequila bottle: keep it in the background, never promote the brand.
 - The guest-cabana-drink-phone, guest-poolside-drink and guests-lawn-football-* photos are flat, ungraded camera files: colour-correct them (contrast, saturation) before posting.
 - Prive confirmed consent for guests-cabana-lawn-drinks.jpg and guests-arriving-party.jpg (11 December 2026). guests-arriving-party.jpg is flat and dim: colour-correct and brighten before posting.
+- roof-deck-lounge-sea-wide.jpg and bar-cocktail-menu-sign.jpg are flat and dim: colour-correct and brighten before posting.
